@@ -49,6 +49,16 @@ AutoPublish is an AI-powered content generation platform that automatically draf
 
 ---
 
+
+## How it Looks
+
+
+https://github.com/user-attachments/assets/aafe4400-a74a-459a-9bf4-dbf7ee997420
+
+
+
+---
+
 ## Setup and Installation
 
 ### Prerequisites
